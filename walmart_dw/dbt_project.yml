@@ -1,0 +1,16 @@
+name: walmart_dw
+version: "1.0.0"
+profile: walmart_dw
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+
+models:
+  walmart_dw:
+    staging:
+      +schema: staging
+      +materialized: view
+    warehouse:
+      +schema: warehouse
+      +materialized: table
