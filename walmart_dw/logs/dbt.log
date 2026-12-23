@@ -1,0 +1,755 @@
+[0m05:59:49.949901 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbf36e96660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbf38da4cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbf3585b890>]}
+
+
+============================== 05:59:49.955047 | c6f46d10-8e06-4a69-b48b-2ad4f13c817c ==============================
+[0m05:59:49.955047 [info ] [MainThread]: Running with dbt=1.12.8
+[0m05:59:49.955801 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'introspect': 'True', 'invocation_command': 'dbt debug', 'maximum_seed_size_mib': '1', 'quiet': 'False', 'version_check': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'no_print': 'None', 'hints_enabled': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '.', 'indirect_selection': 'eager', 'debug': 'False', 'printer_width': '80', 'static_parser': 'True', 'log_format': 'default', 'cache_selected_only': 'False', 'log_path': '/workspaces/walmart_dw/walmart_dw/logs', 'empty': 'None', 'use_experimental_parser': 'False', 'target_path': 'None', 'warn_error': 'None', 'use_colors': 'True'}
+[0m05:59:49.972759 [info ] [MainThread]: dbt version: 1.12.8
+[0m05:59:49.973288 [info ] [MainThread]: python version: 3.14.2
+[0m05:59:49.973806 [info ] [MainThread]: python path: /workspaces/walmart_dw/walmart_dw/.venv/bin/python
+[0m05:59:49.974404 [info ] [MainThread]: os info: Linux-6.8.0-1073-azure-x86_64-with-glibc2.39
+[0m05:59:50.179448 [info ] [MainThread]: Using profiles dir at .
+[0m05:59:50.180037 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m05:59:50.180514 [info ] [MainThread]: Using dbt_project.yml file at /workspaces/walmart_dw/walmart_dw/dbt_project.yml
+[0m05:59:50.182418 [info ] [MainThread]: adapter type: duckdb
+[0m05:59:50.182917 [info ] [MainThread]: adapter version: 1.12.0
+[0m05:59:50.344791 [info ] [MainThread]: Configuration:
+[0m05:59:50.345417 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m05:59:50.345955 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m05:59:50.346435 [info ] [MainThread]: Required dependencies:
+[0m05:59:50.346968 [debug] [MainThread]: Executing "git --help"
+[0m05:59:50.349855 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m05:59:50.350463 [debug] [MainThread]: STDERR: "b''"
+[0m05:59:50.350913 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m05:59:50.351536 [info ] [MainThread]: Connection:
+[0m05:59:50.352248 [info ] [MainThread]:   database: walmart
+[0m05:59:50.352993 [info ] [MainThread]:   schema: main
+[0m05:59:50.353680 [info ] [MainThread]:   path: walmart.duckdb
+[0m05:59:50.354339 [info ] [MainThread]:   config_options: None
+[0m05:59:50.355027 [info ] [MainThread]:   extensions: None
+[0m05:59:50.355708 [info ] [MainThread]:   extension_repositories: None
+[0m05:59:50.356303 [info ] [MainThread]:   settings: {}
+[0m05:59:50.356896 [info ] [MainThread]:   external_root: .
+[0m05:59:50.357460 [info ] [MainThread]:   use_credential_provider: None
+[0m05:59:50.358130 [info ] [MainThread]:   attach: None
+[0m05:59:50.358672 [info ] [MainThread]:   filesystems: None
+[0m05:59:50.359157 [info ] [MainThread]:   plugins: None
+[0m05:59:50.359921 [info ] [MainThread]:   disable_transactions: False
+[0m05:59:50.360805 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m05:59:50.493298 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m05:59:50.524811 [debug] [MainThread]: Using duckdb connection "debug"
+[0m05:59:50.525310 [debug] [MainThread]: On debug: select 1 as id
+[0m05:59:50.525768 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m05:59:51.176396 [debug] [MainThread]: SQL status: OK in 0.651 seconds
+[0m05:59:51.177568 [debug] [MainThread]: On debug: Close
+[0m05:59:51.178071 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m05:59:51.178914 [info ] [MainThread]: [32mAll checks passed![0m
+[0m05:59:51.181663 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 1.334069, "process_in_blocks": "39560", "process_kernel_time": 0.382997, "process_mem_max_rss": "170072", "process_out_blocks": "48", "process_user_time": 2.200241}
+[0m05:59:51.182261 [debug] [MainThread]: Command `dbt debug` succeeded at 05:59:51.182146 after 1.33 seconds
+[0m05:59:51.182733 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m05:59:51.184424 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbf35709e00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbf3051bd10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fbf3052a360>]}
+[0m05:59:51.185346 [debug] [MainThread]: Flushing usage events
+[0m05:59:52.243302 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m06:01:47.316213 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ed4fb5a2660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ed4fd438cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ed4f9d67890>]}
+
+
+============================== 06:01:47.321455 | e0d3e9e3-b993-4a41-8a12-0433e93dfd89 ==============================
+[0m06:01:47.321455 [info ] [MainThread]: Running with dbt=1.12.8
+[0m06:01:47.322576 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'log_path': '/workspaces/walmart_dw/walmart_dw/logs', 'version_check': 'True', 'printer_width': '80', 'hints_enabled': 'True', 'maximum_seed_size_mib': '1', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'cache_selected_only': 'False', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'profiles_dir': '.', 'debug': 'False', 'invocation_command': 'dbt debug', 'warn_error': 'None', 'quiet': 'False', 'log_format': 'default', 'static_parser': 'True', 'empty': 'None', 'use_colors': 'True', 'partial_parse': 'True', 'no_print': 'None', 'log_cache_events': 'False', 'indirect_selection': 'eager'}
+[0m06:01:47.338945 [info ] [MainThread]: dbt version: 1.12.8
+[0m06:01:47.339801 [info ] [MainThread]: python version: 3.14.2
+[0m06:01:47.340575 [info ] [MainThread]: python path: /workspaces/walmart_dw/walmart_dw/.venv/bin/python
+[0m06:01:47.341344 [info ] [MainThread]: os info: Linux-6.8.0-1073-azure-x86_64-with-glibc2.39
+[0m06:01:47.540284 [info ] [MainThread]: Using profiles dir at .
+[0m06:01:47.540979 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m06:01:47.541521 [info ] [MainThread]: Using dbt_project.yml file at /workspaces/walmart_dw/walmart_dw/dbt_project.yml
+[0m06:01:47.543986 [info ] [MainThread]: adapter type: duckdb
+[0m06:01:47.544552 [info ] [MainThread]: adapter version: 1.12.0
+[0m06:01:47.735680 [info ] [MainThread]: Configuration:
+[0m06:01:47.736370 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m06:01:47.736864 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m06:01:47.737323 [info ] [MainThread]: Required dependencies:
+[0m06:01:47.737883 [debug] [MainThread]: Executing "git --help"
+[0m06:01:47.740487 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m06:01:47.741128 [debug] [MainThread]: STDERR: "b''"
+[0m06:01:47.741542 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m06:01:47.742086 [info ] [MainThread]: Connection:
+[0m06:01:47.742808 [info ] [MainThread]:   database: walmart
+[0m06:01:47.743445 [info ] [MainThread]:   schema: main
+[0m06:01:47.744121 [info ] [MainThread]:   path: walmart.duckdb
+[0m06:01:47.744765 [info ] [MainThread]:   config_options: None
+[0m06:01:47.745280 [info ] [MainThread]:   extensions: None
+[0m06:01:47.745871 [info ] [MainThread]:   extension_repositories: None
+[0m06:01:47.746347 [info ] [MainThread]:   settings: {}
+[0m06:01:47.747232 [info ] [MainThread]:   external_root: .
+[0m06:01:47.747814 [info ] [MainThread]:   use_credential_provider: None
+[0m06:01:47.748325 [info ] [MainThread]:   attach: None
+[0m06:01:47.748878 [info ] [MainThread]:   filesystems: None
+[0m06:01:47.749372 [info ] [MainThread]:   plugins: None
+[0m06:01:47.749984 [info ] [MainThread]:   disable_transactions: False
+[0m06:01:47.750836 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m06:01:47.889426 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m06:01:47.916859 [debug] [MainThread]: Using duckdb connection "debug"
+[0m06:01:47.917383 [debug] [MainThread]: On debug: select 1 as id
+[0m06:01:47.917860 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m06:01:47.947233 [debug] [MainThread]: SQL status: OK in 0.029 seconds
+[0m06:01:47.951189 [debug] [MainThread]: On debug: Close
+[0m06:01:47.951783 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m06:01:47.952330 [info ] [MainThread]: [32mAll checks passed![0m
+[0m06:01:47.953534 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.7490891, "process_in_blocks": "16", "process_kernel_time": 0.381627, "process_mem_max_rss": "171200", "process_out_blocks": "24", "process_user_time": 2.416976}
+[0m06:01:47.954170 [debug] [MainThread]: Command `dbt debug` succeeded at 06:01:47.954057 after 0.75 seconds
+[0m06:01:47.954584 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m06:01:47.956403 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ed4f9e15e00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ed4f4c27d10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ed4f4c36360>]}
+[0m06:01:47.957042 [debug] [MainThread]: Flushing usage events
+[0m06:01:48.949792 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m06:27:16.384061 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bd7492660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bd933cb90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bd5cd7890>]}
+
+
+============================== 06:27:16.387528 | 6ac4091e-cda5-4e53-aec9-935059c71e55 ==============================
+[0m06:27:16.387528 [info ] [MainThread]: Running with dbt=1.12.8
+[0m06:27:16.388334 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'log_format': 'default', 'log_path': '/workspaces/walmart_dw/walmart_dw/logs', 'version_check': 'True', 'fail_fast': 'False', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'profiles_dir': '.', 'invocation_command': 'dbt run --select staging', 'partial_parse': 'True', 'target_path': 'None', 'hints_enabled': 'True', 'introspect': 'True', 'empty': 'False', 'printer_width': '80', 'cache_selected_only': 'False', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'debug': 'False', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'use_colors': 'True', 'quiet': 'False'}
+[0m06:27:16.766432 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6ac4091e-cda5-4e53-aec9-935059c71e55', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bd9a67e10>]}
+[0m06:27:16.846008 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6ac4091e-cda5-4e53-aec9-935059c71e55', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bd5a899d0>]}
+[0m06:27:16.848273 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m06:27:16.992738 [debug] [MainThread]: checksum: 2e6da0dfd892289d09f78a6fa5c84b2a68266358cde6e731042c48d3128c938a, vars: {}, profile: walmart_dw, target: dev, version: 1.12.8
+[0m06:27:16.993936 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m06:27:16.994811 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '6ac4091e-cda5-4e53-aec9-935059c71e55', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bd0d73250>]}
+[0m06:27:18.693973 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.walmart_dw.warehouse
+[0m06:27:18.698717 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6ac4091e-cda5-4e53-aec9-935059c71e55', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bd00c6f30>]}
+[0m06:27:18.875922 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/walmart_dw/walmart_dw/target/manifest.json
+[0m06:27:18.879833 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/walmart_dw/walmart_dw/target/semantic_manifest.json
+[0m06:27:18.903565 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/walmart_dw/walmart_dw/target/osi_document.json
+[0m06:27:18.917737 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6ac4091e-cda5-4e53-aec9-935059c71e55', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bcf618830>]}
+[0m06:27:18.918333 [info ] [MainThread]: Found 1 model, 1 source, 531 macros
+[0m06:27:18.918917 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6ac4091e-cda5-4e53-aec9-935059c71e55', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bcf7f3ba0>]}
+[0m06:27:18.921361 [info ] [MainThread]: 
+[0m06:27:18.922033 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m06:27:18.922686 [info ] [MainThread]: 
+[0m06:27:18.923690 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m06:27:18.925539 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_walmart'
+[0m06:27:19.004620 [debug] [ThreadPool]: Using duckdb connection "list_walmart"
+[0m06:27:19.005324 [debug] [ThreadPool]: On list_walmart: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "connection_name": "list_walmart"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"walmart"'
+    
+  
+  
+[0m06:27:19.005815 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:27:19.064385 [debug] [ThreadPool]: SQL status: OK in 0.058 seconds
+[0m06:27:19.066569 [debug] [ThreadPool]: On list_walmart: Close
+[0m06:27:19.068181 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_walmart, now create_walmart_staging)
+[0m06:27:19.068969 [debug] [ThreadPool]: Creating schema "database: "walmart"
+schema: "staging"
+"
+[0m06:27:19.078275 [debug] [ThreadPool]: Using duckdb connection "create_walmart_staging"
+[0m06:27:19.078891 [debug] [ThreadPool]: On create_walmart_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "connection_name": "create_walmart_staging"} */
+select database_name, type from duckdb_databases()
+[0m06:27:19.079415 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m06:27:19.080661 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m06:27:19.083644 [debug] [ThreadPool]: Using duckdb connection "create_walmart_staging"
+[0m06:27:19.085142 [debug] [ThreadPool]: On create_walmart_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "connection_name": "create_walmart_staging"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='walmart'
+        and type != 'duckdb'
+    
+  
+[0m06:27:19.088714 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m06:27:19.090754 [debug] [ThreadPool]: Using duckdb connection "create_walmart_staging"
+[0m06:27:19.091431 [debug] [ThreadPool]: On create_walmart_staging: BEGIN
+[0m06:27:19.092315 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:27:19.092762 [debug] [ThreadPool]: Using duckdb connection "create_walmart_staging"
+[0m06:27:19.093178 [debug] [ThreadPool]: On create_walmart_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "connection_name": "create_walmart_staging"} */
+
+    
+    
+        create schema if not exists "walmart"."staging"
+    
+[0m06:27:19.094247 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:27:19.095667 [debug] [ThreadPool]: On create_walmart_staging: COMMIT
+[0m06:27:19.096104 [debug] [ThreadPool]: Using duckdb connection "create_walmart_staging"
+[0m06:27:19.096514 [debug] [ThreadPool]: On create_walmart_staging: COMMIT
+[0m06:27:19.101558 [debug] [ThreadPool]: SQL status: OK in 0.005 seconds
+[0m06:27:19.102086 [debug] [ThreadPool]: On create_walmart_staging: Close
+[0m06:27:19.103589 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_walmart_staging, now list_walmart_staging)
+[0m06:27:19.109092 [debug] [ThreadPool]: Using duckdb connection "list_walmart_staging"
+[0m06:27:19.109566 [debug] [ThreadPool]: On list_walmart_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "connection_name": "list_walmart_staging"} */
+select
+      'walmart' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'staging'
+    and lower(table_catalog) = 'walmart'
+  
+[0m06:27:19.110028 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m06:27:19.113179 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m06:27:19.114421 [debug] [ThreadPool]: On list_walmart_staging: Close
+[0m06:27:19.115783 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6ac4091e-cda5-4e53-aec9-935059c71e55', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bcf7465d0>]}
+[0m06:27:19.116424 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:27:19.117035 [debug] [MainThread]: On master: BEGIN
+[0m06:27:19.117659 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m06:27:19.118676 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m06:27:19.119397 [debug] [MainThread]: On master: COMMIT
+[0m06:27:19.119885 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:27:19.120306 [debug] [MainThread]: On master: COMMIT
+[0m06:27:19.121295 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m06:27:19.122164 [debug] [MainThread]: On master: Close
+[0m06:27:19.125762 [debug] [Thread-1 (]: Began running node model.walmart_dw.stg_walmart_raw
+[0m06:27:19.126430 [info ] [Thread-1 (]: 1 of 1 START sql view model staging.stg_walmart_raw ............................ [RUN]
+[0m06:27:19.127130 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_walmart_staging, now model.walmart_dw.stg_walmart_raw)
+[0m06:27:19.127670 [debug] [Thread-1 (]: Began compiling node model.walmart_dw.stg_walmart_raw
+[0m06:27:19.136924 [debug] [Thread-1 (]: Writing injected SQL for node "model.walmart_dw.stg_walmart_raw"
+[0m06:27:19.138277 [debug] [Thread-1 (]: Began executing node model.walmart_dw.stg_walmart_raw
+[0m06:27:19.140008 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.stg_walmart_raw"
+[0m06:27:19.140523 [debug] [Thread-1 (]: On model.walmart_dw.stg_walmart_raw: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.stg_walmart_raw"} */
+
+            select database_name, schema_name, table_name, constraint_type, referenced_table
+            from duckdb_constraints()
+            where constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+            
+[0m06:27:19.141037 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m06:27:19.147681 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m06:27:19.193804 [debug] [Thread-1 (]: Writing runtime sql for node "model.walmart_dw.stg_walmart_raw"
+[0m06:27:19.194967 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.stg_walmart_raw"
+[0m06:27:19.195455 [debug] [Thread-1 (]: On model.walmart_dw.stg_walmart_raw: BEGIN
+[0m06:27:19.196333 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:27:19.196853 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.stg_walmart_raw"
+[0m06:27:19.197403 [debug] [Thread-1 (]: On model.walmart_dw.stg_walmart_raw: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.stg_walmart_raw"} */
+
+  
+  create view "walmart"."staging"."stg_walmart_raw__dbt_tmp" as (
+    select
+    "Row ID" as row_id,
+    "Order ID" as order_id,
+    cast("Order Date" as date) as order_date,
+    cast("Ship Date" as date) as ship_date,
+    "Order Priority" as order_priority,
+    "Ship Mode" as ship_mode,
+    "Customer Name" as customer_name,
+    "Customer Segment" as customer_segment,
+    "Customer Age" as customer_age,
+    "City" as city,
+    "State" as state,
+    "Region" as region,
+    "Zip Code" as zip_code,
+    "Product Name" as product_name,
+    "Product Category" as product_category,
+    "Product Sub-Category" as product_sub_category,
+    "Product Container" as product_container,
+    "Product Base Margin" as product_base_margin,
+    "Order Quantity" as order_quantity,
+    "Unit Price" as unit_price,
+    "Discount" as discount,
+    "Sales" as sales,
+    "Profit" as profit,
+    "Shipping Cost" as shipping_cost,
+    "Number of Records" as number_of_records
+from "walmart"."raw"."raw_data"
+  );
+
+[0m06:27:19.199096 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m06:27:19.205070 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.stg_walmart_raw"
+[0m06:27:19.205614 [debug] [Thread-1 (]: On model.walmart_dw.stg_walmart_raw: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.stg_walmart_raw"} */
+alter view "walmart"."staging"."stg_walmart_raw__dbt_tmp" rename to "stg_walmart_raw"
+[0m06:27:19.206529 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:27:19.219673 [debug] [Thread-1 (]: On model.walmart_dw.stg_walmart_raw: COMMIT
+[0m06:27:19.220223 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.stg_walmart_raw"
+[0m06:27:19.220701 [debug] [Thread-1 (]: On model.walmart_dw.stg_walmart_raw: COMMIT
+[0m06:27:19.224163 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m06:27:19.229813 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.stg_walmart_raw"
+[0m06:27:19.230586 [debug] [Thread-1 (]: On model.walmart_dw.stg_walmart_raw: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.stg_walmart_raw"} */
+
+      drop view if exists "walmart"."staging"."stg_walmart_raw__dbt_backup" cascade
+    
+[0m06:27:19.231848 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:27:19.236298 [debug] [Thread-1 (]: On model.walmart_dw.stg_walmart_raw: Close
+[0m06:27:19.239141 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6ac4091e-cda5-4e53-aec9-935059c71e55', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bd71b9910>]}
+[0m06:27:19.240025 [info ] [Thread-1 (]: 1 of 1 OK created sql view model staging.stg_walmart_raw ....................... [[32mOK[0m in 0.11s]
+[0m06:27:19.240895 [debug] [Thread-1 (]: Finished running node model.walmart_dw.stg_walmart_raw
+[0m06:27:19.242527 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:27:19.243002 [debug] [MainThread]: On master: BEGIN
+[0m06:27:19.243408 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m06:27:19.244170 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m06:27:19.244589 [debug] [MainThread]: On master: COMMIT
+[0m06:27:19.245052 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:27:19.245445 [debug] [MainThread]: On master: COMMIT
+[0m06:27:19.246316 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m06:27:19.246765 [debug] [MainThread]: On master: Close
+[0m06:27:19.247814 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m06:27:19.248443 [debug] [MainThread]: Connection 'model.walmart_dw.stg_walmart_raw' was properly closed.
+[0m06:27:19.257539 [info ] [MainThread]: 
+[0m06:27:19.258118 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 0.33 seconds (0.33s).
+[0m06:27:19.259034 [debug] [MainThread]: Command end result
+[0m06:27:19.294273 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/walmart_dw/walmart_dw/target/manifest.json
+[0m06:27:19.296626 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/walmart_dw/walmart_dw/target/semantic_manifest.json
+[0m06:27:19.299235 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/walmart_dw/walmart_dw/target/osi_document.json
+[0m06:27:19.308435 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/walmart_dw/walmart_dw/target/run_results.json
+[0m06:27:19.308891 [info ] [MainThread]: 
+[0m06:27:19.309478 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m06:27:19.309991 [info ] [MainThread]: 
+[0m06:27:19.310526 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m06:27:19.312125 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 3.0290315, "process_in_blocks": "8104", "process_kernel_time": 0.46676, "process_mem_max_rss": "204840", "process_out_blocks": "4496", "process_user_time": 4.578179}
+[0m06:27:19.312998 [debug] [MainThread]: Command `dbt run` succeeded at 06:27:19.312850 after 3.03 seconds
+[0m06:27:19.315244 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bcf779b30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bceab0680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6bd72cc850>]}
+[0m06:27:19.315988 [debug] [MainThread]: Flushing usage events
+[0m06:27:20.289140 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m06:37:02.280809 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a5543dc2660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a5545c9ccd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a5542607890>]}
+
+
+============================== 06:37:02.284507 | 13c2375b-711d-4d5d-b99f-5f913d20d19c ==============================
+[0m06:37:02.284507 [info ] [MainThread]: Running with dbt=1.12.8
+[0m06:37:02.285321 [debug] [MainThread]: running dbt with arguments {'hints_enabled': 'True', 'cache_selected_only': 'False', 'maximum_seed_size_mib': '1', 'fail_fast': 'False', 'invocation_command': 'dbt run --select dim_date dim_product dim_customer dim_location dim_shipping', 'target_path': 'None', 'static_parser': 'True', 'indirect_selection': 'eager', 'quiet': 'False', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'log_format': 'default', 'version_check': 'True', 'use_colors': 'True', 'empty': 'False', 'log_cache_events': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'debug': 'False', 'printer_width': '80', 'no_print': 'None', 'log_path': '/workspaces/walmart_dw/walmart_dw/logs', 'use_experimental_parser': 'False', 'profiles_dir': '.', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m06:37:02.662584 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '13c2375b-711d-4d5d-b99f-5f913d20d19c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a55463bbe10>]}
+[0m06:37:02.740520 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '13c2375b-711d-4d5d-b99f-5f913d20d19c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a553d7599d0>]}
+[0m06:37:02.742849 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m06:37:02.908892 [debug] [MainThread]: checksum: 2e6da0dfd892289d09f78a6fa5c84b2a68266358cde6e731042c48d3128c938a, vars: {}, profile: walmart_dw, target: dev, version: 1.12.8
+[0m06:37:03.042633 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 5 files added, 0 files changed.
+[0m06:37:03.043322 [debug] [MainThread]: Partial parsing: added file: walmart_dw://models/warehouse/dim_date.sql
+[0m06:37:03.043846 [debug] [MainThread]: Partial parsing: added file: walmart_dw://models/warehouse/dim_location.sql
+[0m06:37:03.044298 [debug] [MainThread]: Partial parsing: added file: walmart_dw://models/warehouse/dim_product.sql
+[0m06:37:03.044752 [debug] [MainThread]: Partial parsing: added file: walmart_dw://models/warehouse/dim_customer.sql
+[0m06:37:03.045197 [debug] [MainThread]: Partial parsing: added file: walmart_dw://models/warehouse/dim_shipping.sql
+[0m06:37:03.666415 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '13c2375b-711d-4d5d-b99f-5f913d20d19c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a553d2bd950>]}
+[0m06:37:03.781589 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/walmart_dw/walmart_dw/target/manifest.json
+[0m06:37:03.786145 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/walmart_dw/walmart_dw/target/semantic_manifest.json
+[0m06:37:03.805522 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/walmart_dw/walmart_dw/target/osi_document.json
+[0m06:37:03.815709 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '13c2375b-711d-4d5d-b99f-5f913d20d19c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a553c91f4d0>]}
+[0m06:37:03.816453 [info ] [MainThread]: Found 6 models, 1 source, 531 macros
+[0m06:37:03.817121 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '13c2375b-711d-4d5d-b99f-5f913d20d19c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a553c9ac830>]}
+[0m06:37:03.820004 [info ] [MainThread]: 
+[0m06:37:03.820746 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m06:37:03.821344 [info ] [MainThread]: 
+[0m06:37:03.822308 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m06:37:03.830133 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_walmart'
+[0m06:37:03.870348 [debug] [ThreadPool]: Using duckdb connection "list_walmart"
+[0m06:37:03.871055 [debug] [ThreadPool]: On list_walmart: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "connection_name": "list_walmart"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"walmart"'
+    
+  
+  
+[0m06:37:03.871622 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m06:37:03.911427 [debug] [ThreadPool]: SQL status: OK in 0.040 seconds
+[0m06:37:03.913254 [debug] [ThreadPool]: On list_walmart: Close
+[0m06:37:03.914430 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_walmart, now create_walmart_warehouse)
+[0m06:37:03.915197 [debug] [ThreadPool]: Creating schema "database: "walmart"
+schema: "warehouse"
+"
+[0m06:37:03.927079 [debug] [ThreadPool]: Using duckdb connection "create_walmart_warehouse"
+[0m06:37:03.928221 [debug] [ThreadPool]: On create_walmart_warehouse: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "connection_name": "create_walmart_warehouse"} */
+select database_name, type from duckdb_databases()
+[0m06:37:03.928961 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m06:37:03.932792 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m06:37:03.935901 [debug] [ThreadPool]: Using duckdb connection "create_walmart_warehouse"
+[0m06:37:03.936637 [debug] [ThreadPool]: On create_walmart_warehouse: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "connection_name": "create_walmart_warehouse"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='walmart'
+        and type != 'duckdb'
+    
+  
+[0m06:37:03.938335 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m06:37:03.939821 [debug] [ThreadPool]: Using duckdb connection "create_walmart_warehouse"
+[0m06:37:03.940325 [debug] [ThreadPool]: On create_walmart_warehouse: BEGIN
+[0m06:37:03.941138 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:37:03.941592 [debug] [ThreadPool]: Using duckdb connection "create_walmart_warehouse"
+[0m06:37:03.942090 [debug] [ThreadPool]: On create_walmart_warehouse: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "connection_name": "create_walmart_warehouse"} */
+
+    
+    
+        create schema if not exists "walmart"."warehouse"
+    
+[0m06:37:03.942975 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m06:37:03.943989 [debug] [ThreadPool]: On create_walmart_warehouse: COMMIT
+[0m06:37:03.944466 [debug] [ThreadPool]: Using duckdb connection "create_walmart_warehouse"
+[0m06:37:03.944946 [debug] [ThreadPool]: On create_walmart_warehouse: COMMIT
+[0m06:37:03.970893 [debug] [ThreadPool]: SQL status: OK in 0.025 seconds
+[0m06:37:03.971583 [debug] [ThreadPool]: On create_walmart_warehouse: Close
+[0m06:37:03.973923 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_walmart_warehouse, now list_walmart_staging)
+[0m06:37:03.979990 [debug] [ThreadPool]: Using duckdb connection "list_walmart_staging"
+[0m06:37:03.980661 [debug] [ThreadPool]: On list_walmart_staging: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "connection_name": "list_walmart_staging"} */
+select
+      'walmart' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'staging'
+    and lower(table_catalog) = 'walmart'
+  
+[0m06:37:03.981198 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m06:37:03.984653 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m06:37:03.986448 [debug] [ThreadPool]: On list_walmart_staging: Close
+[0m06:37:03.987421 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_walmart_staging, now list_walmart_warehouse)
+[0m06:37:03.989232 [debug] [ThreadPool]: Using duckdb connection "list_walmart_warehouse"
+[0m06:37:03.989771 [debug] [ThreadPool]: On list_walmart_warehouse: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "connection_name": "list_walmart_warehouse"} */
+select
+      'walmart' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'warehouse'
+    and lower(table_catalog) = 'walmart'
+  
+[0m06:37:03.990239 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m06:37:03.993305 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m06:37:03.994727 [debug] [ThreadPool]: On list_walmart_warehouse: Close
+[0m06:37:03.995760 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '13c2375b-711d-4d5d-b99f-5f913d20d19c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a553c9d42c0>]}
+[0m06:37:03.996408 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:37:03.996890 [debug] [MainThread]: On master: BEGIN
+[0m06:37:03.997313 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m06:37:03.998159 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m06:37:03.998640 [debug] [MainThread]: On master: COMMIT
+[0m06:37:03.999073 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:37:03.999490 [debug] [MainThread]: On master: COMMIT
+[0m06:37:04.000340 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m06:37:04.000928 [debug] [MainThread]: On master: Close
+[0m06:37:04.005258 [debug] [Thread-1 (]: Began running node model.walmart_dw.dim_customer
+[0m06:37:04.006470 [info ] [Thread-1 (]: 1 of 5 START sql table model warehouse.dim_customer ............................ [RUN]
+[0m06:37:04.007518 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_walmart_warehouse, now model.walmart_dw.dim_customer)
+[0m06:37:04.008417 [debug] [Thread-1 (]: Began compiling node model.walmart_dw.dim_customer
+[0m06:37:04.021186 [debug] [Thread-1 (]: Writing injected SQL for node "model.walmart_dw.dim_customer"
+[0m06:37:04.022205 [debug] [Thread-1 (]: Began executing node model.walmart_dw.dim_customer
+[0m06:37:04.023593 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_customer"
+[0m06:37:04.024194 [debug] [Thread-1 (]: On model.walmart_dw.dim_customer: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_customer"} */
+
+            select database_name, schema_name, table_name, constraint_type, referenced_table
+            from duckdb_constraints()
+            where constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+            
+[0m06:37:04.024736 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m06:37:04.031701 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m06:37:04.132159 [debug] [Thread-1 (]: Writing runtime sql for node "model.walmart_dw.dim_customer"
+[0m06:37:04.133260 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_customer"
+[0m06:37:04.133789 [debug] [Thread-1 (]: On model.walmart_dw.dim_customer: BEGIN
+[0m06:37:04.134686 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:37:04.135178 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_customer"
+[0m06:37:04.135690 [debug] [Thread-1 (]: On model.walmart_dw.dim_customer: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_customer"} */
+
+    
+
+    create  table
+      "walmart"."warehouse"."dim_customer__dbt_tmp"
+  
+    
+    as (
+      select
+    row_number() over (order by customer_name, customer_segment, customer_age) as customer_key,
+    customer_name,
+    customer_segment,
+    customer_age
+from (
+    select distinct
+        customer_name,
+        customer_segment,
+        customer_age
+    from "walmart"."staging"."stg_walmart_raw"
+)
+    );
+    
+  
+[0m06:37:04.147568 [debug] [Thread-1 (]: SQL status: OK 4961 in 0.011 seconds
+[0m06:37:04.157160 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_customer"
+[0m06:37:04.158491 [debug] [Thread-1 (]: On model.walmart_dw.dim_customer: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_customer"} */
+alter table "walmart"."warehouse"."dim_customer__dbt_tmp" rename to "dim_customer"
+[0m06:37:04.160950 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m06:37:04.183543 [debug] [Thread-1 (]: On model.walmart_dw.dim_customer: COMMIT
+[0m06:37:04.184335 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_customer"
+[0m06:37:04.184958 [debug] [Thread-1 (]: On model.walmart_dw.dim_customer: COMMIT
+[0m06:37:04.195308 [debug] [Thread-1 (]: SQL status: OK in 0.010 seconds
+[0m06:37:04.201255 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_customer"
+[0m06:37:04.201821 [debug] [Thread-1 (]: On model.walmart_dw.dim_customer: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_customer"} */
+
+      drop table if exists "walmart"."warehouse"."dim_customer__dbt_backup" cascade
+    
+[0m06:37:04.202829 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m06:37:04.205489 [debug] [Thread-1 (]: On model.walmart_dw.dim_customer: Close
+[0m06:37:04.207457 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '13c2375b-711d-4d5d-b99f-5f913d20d19c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a553c9662d0>]}
+[0m06:37:04.208284 [info ] [Thread-1 (]: 1 of 5 OK created sql table model warehouse.dim_customer ....................... [[32mOK 4961[0m in 0.20s]
+[0m06:37:04.209126 [debug] [Thread-1 (]: Finished running node model.walmart_dw.dim_customer
+[0m06:37:04.209690 [debug] [Thread-1 (]: Began running node model.walmart_dw.dim_date
+[0m06:37:04.210361 [info ] [Thread-1 (]: 2 of 5 START sql table model warehouse.dim_date ................................ [RUN]
+[0m06:37:04.211083 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.walmart_dw.dim_customer, now model.walmart_dw.dim_date)
+[0m06:37:04.211562 [debug] [Thread-1 (]: Began compiling node model.walmart_dw.dim_date
+[0m06:37:04.215029 [debug] [Thread-1 (]: Writing injected SQL for node "model.walmart_dw.dim_date"
+[0m06:37:04.217586 [debug] [Thread-1 (]: Began executing node model.walmart_dw.dim_date
+[0m06:37:04.221702 [debug] [Thread-1 (]: Writing runtime sql for node "model.walmart_dw.dim_date"
+[0m06:37:04.222419 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_date"
+[0m06:37:04.222933 [debug] [Thread-1 (]: On model.walmart_dw.dim_date: BEGIN
+[0m06:37:04.223389 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m06:37:04.224300 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m06:37:04.224798 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_date"
+[0m06:37:04.225280 [debug] [Thread-1 (]: On model.walmart_dw.dim_date: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_date"} */
+
+    
+
+    create  table
+      "walmart"."warehouse"."dim_date__dbt_tmp"
+  
+    
+    as (
+      with all_dates as (
+    select order_date as full_date from "walmart"."staging"."stg_walmart_raw"
+    union
+    select ship_date as full_date from "walmart"."staging"."stg_walmart_raw"
+)
+select
+    row_number() over (order by full_date) as date_key,
+    full_date as date,
+    extract(year from full_date)::integer as year,
+    extract(quarter from full_date)::integer as quarter,
+    extract(month from full_date)::integer as month,
+    strftime(full_date, '%B') as month_name,
+    extract(day from full_date)::integer as day,
+    strftime(full_date, '%A') as day_of_week
+from all_dates
+order by full_date
+    );
+    
+  
+[0m06:37:04.240341 [debug] [Thread-1 (]: SQL status: OK 1459 in 0.014 seconds
+[0m06:37:04.243077 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_date"
+[0m06:37:04.243632 [debug] [Thread-1 (]: On model.walmart_dw.dim_date: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_date"} */
+alter table "walmart"."warehouse"."dim_date__dbt_tmp" rename to "dim_date"
+[0m06:37:04.244637 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:37:04.246192 [debug] [Thread-1 (]: On model.walmart_dw.dim_date: COMMIT
+[0m06:37:04.246705 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_date"
+[0m06:37:04.247165 [debug] [Thread-1 (]: On model.walmart_dw.dim_date: COMMIT
+[0m06:37:04.252166 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m06:37:04.254051 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_date"
+[0m06:37:04.254557 [debug] [Thread-1 (]: On model.walmart_dw.dim_date: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_date"} */
+
+      drop table if exists "walmart"."warehouse"."dim_date__dbt_backup" cascade
+    
+[0m06:37:04.255538 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:37:04.257145 [debug] [Thread-1 (]: On model.walmart_dw.dim_date: Close
+[0m06:37:04.257982 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '13c2375b-711d-4d5d-b99f-5f913d20d19c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a552fb99bd0>]}
+[0m06:37:04.259056 [info ] [Thread-1 (]: 2 of 5 OK created sql table model warehouse.dim_date ........................... [[32mOK 1459[0m in 0.05s]
+[0m06:37:04.260182 [debug] [Thread-1 (]: Finished running node model.walmart_dw.dim_date
+[0m06:37:04.261105 [debug] [Thread-1 (]: Began running node model.walmart_dw.dim_location
+[0m06:37:04.262206 [info ] [Thread-1 (]: 3 of 5 START sql table model warehouse.dim_location ............................ [RUN]
+[0m06:37:04.263130 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.walmart_dw.dim_date, now model.walmart_dw.dim_location)
+[0m06:37:04.263926 [debug] [Thread-1 (]: Began compiling node model.walmart_dw.dim_location
+[0m06:37:04.267184 [debug] [Thread-1 (]: Writing injected SQL for node "model.walmart_dw.dim_location"
+[0m06:37:04.268172 [debug] [Thread-1 (]: Began executing node model.walmart_dw.dim_location
+[0m06:37:04.273928 [debug] [Thread-1 (]: Writing runtime sql for node "model.walmart_dw.dim_location"
+[0m06:37:04.275088 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_location"
+[0m06:37:04.275688 [debug] [Thread-1 (]: On model.walmart_dw.dim_location: BEGIN
+[0m06:37:04.276225 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m06:37:04.277222 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m06:37:04.277776 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_location"
+[0m06:37:04.278269 [debug] [Thread-1 (]: On model.walmart_dw.dim_location: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_location"} */
+
+    
+
+    create  table
+      "walmart"."warehouse"."dim_location__dbt_tmp"
+  
+    
+    as (
+      select
+    row_number() over (order by city, state, region, zip_code) as location_key,
+    city,
+    state,
+    region,
+    zip_code
+from (
+    select distinct
+        city,
+        state,
+        region,
+        zip_code
+    from "walmart"."staging"."stg_walmart_raw"
+)
+    );
+    
+  
+[0m06:37:04.283425 [debug] [Thread-1 (]: SQL status: OK 1636 in 0.005 seconds
+[0m06:37:04.286186 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_location"
+[0m06:37:04.286766 [debug] [Thread-1 (]: On model.walmart_dw.dim_location: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_location"} */
+alter table "walmart"."warehouse"."dim_location__dbt_tmp" rename to "dim_location"
+[0m06:37:04.287862 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m06:37:04.289481 [debug] [Thread-1 (]: On model.walmart_dw.dim_location: COMMIT
+[0m06:37:04.290020 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_location"
+[0m06:37:04.290511 [debug] [Thread-1 (]: On model.walmart_dw.dim_location: COMMIT
+[0m06:37:04.295780 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m06:37:04.297490 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_location"
+[0m06:37:04.298148 [debug] [Thread-1 (]: On model.walmart_dw.dim_location: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_location"} */
+
+      drop table if exists "walmart"."warehouse"."dim_location__dbt_backup" cascade
+    
+[0m06:37:04.299295 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:37:04.301518 [debug] [Thread-1 (]: On model.walmart_dw.dim_location: Close
+[0m06:37:04.302496 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '13c2375b-711d-4d5d-b99f-5f913d20d19c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a552fbc09b0>]}
+[0m06:37:04.303548 [info ] [Thread-1 (]: 3 of 5 OK created sql table model warehouse.dim_location ....................... [[32mOK 1636[0m in 0.04s]
+[0m06:37:04.304942 [debug] [Thread-1 (]: Finished running node model.walmart_dw.dim_location
+[0m06:37:04.305475 [debug] [Thread-1 (]: Began running node model.walmart_dw.dim_product
+[0m06:37:04.306178 [info ] [Thread-1 (]: 4 of 5 START sql table model warehouse.dim_product ............................. [RUN]
+[0m06:37:04.306830 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.walmart_dw.dim_location, now model.walmart_dw.dim_product)
+[0m06:37:04.307303 [debug] [Thread-1 (]: Began compiling node model.walmart_dw.dim_product
+[0m06:37:04.309484 [debug] [Thread-1 (]: Writing injected SQL for node "model.walmart_dw.dim_product"
+[0m06:37:04.310306 [debug] [Thread-1 (]: Began executing node model.walmart_dw.dim_product
+[0m06:37:04.315176 [debug] [Thread-1 (]: Writing runtime sql for node "model.walmart_dw.dim_product"
+[0m06:37:04.316155 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_product"
+[0m06:37:04.316909 [debug] [Thread-1 (]: On model.walmart_dw.dim_product: BEGIN
+[0m06:37:04.317658 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m06:37:04.318838 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m06:37:04.319369 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_product"
+[0m06:37:04.320156 [debug] [Thread-1 (]: On model.walmart_dw.dim_product: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_product"} */
+
+    
+
+    create  table
+      "walmart"."warehouse"."dim_product__dbt_tmp"
+  
+    
+    as (
+      select
+    row_number() over (order by product_name, product_category, product_sub_category, product_container, product_base_margin) as product_key,
+    product_name,
+    product_category,
+    product_sub_category,
+    product_container,
+    product_base_margin
+from (
+    select distinct
+        product_name,
+        product_category,
+        product_sub_category,
+        product_container,
+        product_base_margin
+    from "walmart"."staging"."stg_walmart_raw"
+)
+    );
+    
+  
+[0m06:37:04.326581 [debug] [Thread-1 (]: SQL status: OK 1289 in 0.005 seconds
+[0m06:37:04.328910 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_product"
+[0m06:37:04.329400 [debug] [Thread-1 (]: On model.walmart_dw.dim_product: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_product"} */
+alter table "walmart"."warehouse"."dim_product__dbt_tmp" rename to "dim_product"
+[0m06:37:04.330300 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:37:04.331904 [debug] [Thread-1 (]: On model.walmart_dw.dim_product: COMMIT
+[0m06:37:04.332383 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_product"
+[0m06:37:04.332864 [debug] [Thread-1 (]: On model.walmart_dw.dim_product: COMMIT
+[0m06:37:04.339371 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m06:37:04.341088 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_product"
+[0m06:37:04.341622 [debug] [Thread-1 (]: On model.walmart_dw.dim_product: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_product"} */
+
+      drop table if exists "walmart"."warehouse"."dim_product__dbt_backup" cascade
+    
+[0m06:37:04.342455 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:37:04.343885 [debug] [Thread-1 (]: On model.walmart_dw.dim_product: Close
+[0m06:37:04.344571 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '13c2375b-711d-4d5d-b99f-5f913d20d19c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a552fd3c9d0>]}
+[0m06:37:04.345339 [info ] [Thread-1 (]: 4 of 5 OK created sql table model warehouse.dim_product ........................ [[32mOK 1289[0m in 0.04s]
+[0m06:37:04.346092 [debug] [Thread-1 (]: Finished running node model.walmart_dw.dim_product
+[0m06:37:04.346809 [debug] [Thread-1 (]: Began running node model.walmart_dw.dim_shipping
+[0m06:37:04.347456 [info ] [Thread-1 (]: 5 of 5 START sql table model warehouse.dim_shipping ............................ [RUN]
+[0m06:37:04.348143 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.walmart_dw.dim_product, now model.walmart_dw.dim_shipping)
+[0m06:37:04.348685 [debug] [Thread-1 (]: Began compiling node model.walmart_dw.dim_shipping
+[0m06:37:04.350857 [debug] [Thread-1 (]: Writing injected SQL for node "model.walmart_dw.dim_shipping"
+[0m06:37:04.351763 [debug] [Thread-1 (]: Began executing node model.walmart_dw.dim_shipping
+[0m06:37:04.356138 [debug] [Thread-1 (]: Writing runtime sql for node "model.walmart_dw.dim_shipping"
+[0m06:37:04.356867 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_shipping"
+[0m06:37:04.357348 [debug] [Thread-1 (]: On model.walmart_dw.dim_shipping: BEGIN
+[0m06:37:04.357859 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m06:37:04.358730 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m06:37:04.359206 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_shipping"
+[0m06:37:04.359764 [debug] [Thread-1 (]: On model.walmart_dw.dim_shipping: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_shipping"} */
+
+    
+
+    create  table
+      "walmart"."warehouse"."dim_shipping__dbt_tmp"
+  
+    
+    as (
+      select
+    row_number() over (order by ship_mode, order_priority) as shipping_key,
+    ship_mode,
+    order_priority
+from (
+    select distinct
+        ship_mode,
+        order_priority
+    from "walmart"."staging"."stg_walmart_raw"
+)
+    );
+    
+  
+[0m06:37:04.364761 [debug] [Thread-1 (]: SQL status: OK 15 in 0.004 seconds
+[0m06:37:04.367342 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_shipping"
+[0m06:37:04.367882 [debug] [Thread-1 (]: On model.walmart_dw.dim_shipping: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_shipping"} */
+alter table "walmart"."warehouse"."dim_shipping__dbt_tmp" rename to "dim_shipping"
+[0m06:37:04.368749 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:37:04.370204 [debug] [Thread-1 (]: On model.walmart_dw.dim_shipping: COMMIT
+[0m06:37:04.370700 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_shipping"
+[0m06:37:04.371164 [debug] [Thread-1 (]: On model.walmart_dw.dim_shipping: COMMIT
+[0m06:37:04.373985 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m06:37:04.375558 [debug] [Thread-1 (]: Using duckdb connection "model.walmart_dw.dim_shipping"
+[0m06:37:04.376075 [debug] [Thread-1 (]: On model.walmart_dw.dim_shipping: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "walmart_dw", "target_name": "dev", "node_id": "model.walmart_dw.dim_shipping"} */
+
+      drop table if exists "walmart"."warehouse"."dim_shipping__dbt_backup" cascade
+    
+[0m06:37:04.376849 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m06:37:04.378206 [debug] [Thread-1 (]: On model.walmart_dw.dim_shipping: Close
+[0m06:37:04.378902 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '13c2375b-711d-4d5d-b99f-5f913d20d19c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a553c9e71c0>]}
+[0m06:37:04.379647 [info ] [Thread-1 (]: 5 of 5 OK created sql table model warehouse.dim_shipping ....................... [[32mOK 15[0m in 0.03s]
+[0m06:37:04.380387 [debug] [Thread-1 (]: Finished running node model.walmart_dw.dim_shipping
+[0m06:37:04.382468 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:37:04.382921 [debug] [MainThread]: On master: BEGIN
+[0m06:37:04.383318 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m06:37:04.384045 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m06:37:04.384464 [debug] [MainThread]: On master: COMMIT
+[0m06:37:04.384916 [debug] [MainThread]: Using duckdb connection "master"
+[0m06:37:04.385320 [debug] [MainThread]: On master: COMMIT
+[0m06:37:04.385958 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m06:37:04.386441 [debug] [MainThread]: On master: Close
+[0m06:37:04.387003 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m06:37:04.387485 [debug] [MainThread]: Connection 'model.walmart_dw.dim_shipping' was properly closed.
+[0m06:37:04.427859 [info ] [MainThread]: 
+[0m06:37:04.428574 [info ] [MainThread]: Finished running 5 table models in 0 hours 0 minutes and 0.61 seconds (0.61s).
+[0m06:37:04.430187 [debug] [MainThread]: Command end result
+[0m06:37:04.470840 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/walmart_dw/walmart_dw/target/manifest.json
+[0m06:37:04.473431 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/walmart_dw/walmart_dw/target/semantic_manifest.json
+[0m06:37:04.475715 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/walmart_dw/walmart_dw/target/osi_document.json
+[0m06:37:04.487111 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/walmart_dw/walmart_dw/target/run_results.json
+[0m06:37:04.487778 [info ] [MainThread]: 
+[0m06:37:04.488533 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m06:37:04.489276 [info ] [MainThread]: 
+[0m06:37:04.490041 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m06:37:04.491793 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.308172, "process_in_blocks": "8728", "process_kernel_time": 0.422011, "process_mem_max_rss": "204416", "process_out_blocks": "8296", "process_user_time": 3.695322}
+[0m06:37:04.492436 [debug] [MainThread]: Command `dbt run` succeeded at 06:37:04.492292 after 2.31 seconds
+[0m06:37:04.494446 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a553d2cf530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a552fbe3c50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a552fbe3d10>]}
+[0m06:37:04.495032 [debug] [MainThread]: Flushing usage events
+[0m06:37:05.699903 [debug] [MainThread]: An error was encountered while trying to flush usage events
